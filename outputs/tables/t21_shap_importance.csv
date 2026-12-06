@@ -1,0 +1,16 @@
+feature,mean_abs_shap,label,share_of_total
+Age,0.7891768,Age,0.26836202
+NumOfProducts,0.6915806,Number of products,0.2351741
+Gender_Male,0.24425712,Gender: male,0.083060384
+IsActiveMember,0.2148625,Active member,0.07306465
+Geography_Germany,0.21386279,Country: Germany,0.0727247
+Active_x_Products,0.20774734,Active x products,0.07064512
+Balance,0.12241291,Account balance,0.041626886
+BalanceToSalary,0.10292768,Balance / salary,0.035000872
+TenureRatio,0.08501231,Tenure / age,0.028908696
+EstimatedSalary,0.07858464,Estimated salary,0.026722949
+CreditScore,0.07234291,Credit score,0.02460043
+ZeroBalance,0.06499015,Zero balance flag,0.022100098
+Tenure,0.02347308,Tenure (years),0.007982093
+Geography_Spain,0.01743378,Country: Spain,0.00592841
+HasCrCard,0.0120530045,Has credit card,0.0040986612

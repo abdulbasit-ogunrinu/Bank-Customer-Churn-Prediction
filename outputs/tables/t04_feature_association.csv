@@ -1,0 +1,12 @@
+feature,type,effect_size,metric,p_value,direction,mutual_info
+Age,numeric,0.7390919905296083,|Cohen's d|,1.2399313093428032e-186,higher when churned,0.07452024820648795
+IsActiveMember,numeric,0.3924307543533997,|Cohen's d|,1.3482685164864016e-55,lower when churned,0.01660482658664164
+ProductsBin,categorical,0.3866009914419414,Cramer's V,0.0,see segment table,0.0689359477608783
+Balance,numeric,0.29636961846422905,|Cohen's d|,1.27556331915205e-32,higher when churned,0.009440817447300853
+Geography,categorical,0.17356708697916934,Cramer's V,3.8303176053541544e-66,see segment table,0.014017045772466472
+NumOfProducts,numeric,0.11885793122513709,|Cohen's d|,1.717333004803991e-06,lower when churned,0.0700121702379164
+Gender,categorical,0.10651248767347464,Cramer's V,1.7204149874840846e-26,see segment table,0.005652197849223051
+CreditScore,numeric,0.06728959284882177,|Cohen's d|,0.006738213892192311,lower when churned,0.0
+Tenure,numeric,0.03476260315436901,|Cohen's d|,0.16152684949473162,lower when churned,0.011465154901526775
+EstimatedSalary,numeric,0.03003496730651613,|Cohen's d|,0.22644042802223788,higher when churned,0.0027039277988822885
+HasCrCard,numeric,0.017721318836651942,|Cohen's d|,0.4754149183760742,lower when churned,0.00563375841254854

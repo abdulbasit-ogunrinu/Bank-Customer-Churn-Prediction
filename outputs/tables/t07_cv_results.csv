@@ -1,0 +1,4 @@
+model,cv_roc_auc_mean,cv_roc_auc_std,fit_seconds,best_params
+XGBoost,0.8658661671369823,0.010866885314537974,103.7,"{""colsample_bytree"": 0.6143990827458112, ""learning_rate"": 0.012593695017526326, ""max_depth"": 4, ""min_child_weight"": 6.487197919619759, ""n_estimators"": 777, ""reg_lambda"": 0.7465555774745709, ""scale_pos_weight"": 3.9, ""subsample"": 0.8533615026041694}"
+HistGradientBoosting,0.8630199555046181,0.011823066832375908,89.5,"{""class_weight"": null, ""l2_regularization"": 0.2653627132902634, ""learning_rate"": 0.1972027914303841, ""max_depth"": 3, ""max_iter"": 240, ""max_leaf_nodes"": 34, ""min_samples_leaf"": 16}"
+Logistic Regression,0.8320241546358987,0.011965584202454015,22.6,"{""C"": 0.5414413211338525, ""class_weight"": ""balanced"", ""l1_ratio"": 0.0}"

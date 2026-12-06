@@ -1,0 +1,525 @@
+{
+  "assumptions": {
+    "contact_cost": 100.0,
+    "retention_success_rate": 0.25,
+    "net_margin_rate": 0.02,
+    "annual_fee_income": 50.0,
+    "horizon_years": 1.0,
+    "mean_contribution": 1588.0923289,
+    "median_contribution": 1998.6224
+  },
+  "exposure": {
+    "book_size": 10000,
+    "test_size": 2000,
+    "total_balance_test": 153809232.89,
+    "total_balance_book": 769046164.4499999,
+    "churned_balance_test": 36708330.81,
+    "churned_balance_book": 183541654.05,
+    "high_risk_n": 211,
+    "high_risk_balance_test": 19759024.67,
+    "high_risk_balance_book": 98795123.35000001,
+    "high_risk_actual_churners": 178,
+    "high_risk_balance_of_churners_test": 16730191.21,
+    "high_risk_balance_of_churners_book": 83650956.05000001,
+    "expected_balance_exposure_test": 38107474.24615861,
+    "expected_balance_exposure_book": 190537371.23079303,
+    "high_value_threshold": 150000,
+    "high_value_n": 200,
+    "high_value_churners": 50,
+    "high_value_high_risk": 23,
+    "expected_contribution_at_risk_test": 782827.4065246673,
+    "expected_contribution_at_risk_book": 3914137.0326233367,
+    "realised_contribution_of_churners_test": 754516.6162
+  },
+  "optimal_threshold_oof": 0.21,
+  "optimal_net_benefit_oof": 339920.73320000013,
+  "analytic_break_even_mean_customer": 0.2518745243716793,
+  "policy_oof": {
+    "optimal": {
+      "threshold": 0.21,
+      "n_targeted": 2085,
+      "targeted_share": 0.260625,
+      "tp": 1158,
+      "fp": 927,
+      "fn": 472,
+      "precision": 0.5553956834532374,
+      "recall": 0.7104294478527607,
+      "contact_cost": 208500.0,
+      "value_lost_from_unsaved_targeted": 1645262.1995999997,
+      "value_lost_from_missed_churners": 865412.3436,
+      "total_cost": 2719174.5431999997,
+      "cost_do_nothing": 3059095.2764,
+      "net_benefit": 339920.73320000013,
+      "value_caught": 2193682.9327999996,
+      "balance_targeted": 192833462.4,
+      "balance_caught": 106789146.64
+    },
+    "at_0.50": {
+      "threshold": 0.5,
+      "n_targeted": 894,
+      "targeted_share": 0.11175,
+      "tp": 716,
+      "fp": 178,
+      "fn": 914,
+      "precision": 0.8008948545861297,
+      "recall": 0.4392638036809816,
+      "contact_cost": 89400.0,
+      "value_lost_from_unsaved_targeted": 1011301.1298,
+      "value_lost_from_missed_churners": 1710693.77,
+      "total_cost": 2811394.8998,
+      "cost_do_nothing": 3059095.2764,
+      "net_benefit": 247700.37660000008,
+      "value_caught": 1348401.5064,
+      "balance_targeted": 82006807.06,
+      "balance_caught": 65630075.32000001
+    },
+    "value_weighted": {
+      "policy": "value-weighted",
+      "n_targeted": 2185,
+      "targeted_share": 0.273125,
+      "tp": 973,
+      "fp": 1212,
+      "fn": 657,
+      "precision": 0.4453089244851259,
+      "recall": 0.5969325153374233,
+      "contact_cost": 218500.0,
+      "total_cost": 2665773.7873,
+      "net_benefit": 393321.4890999999,
+      "balance_targeted": 277205103.70000005,
+      "mean_break_even_prob": 0.1629570827552632
+    }
+  },
+  "policy_test": [
+    {
+      "policy": "Cost-optimal flat threshold",
+      "threshold": "0.210",
+      "n_targeted": 537,
+      "targeted_share": 0.2685,
+      "tp": 297,
+      "fp": 240,
+      "fn": 110,
+      "precision": 0.553072625698324,
+      "recall": 0.7297297297297297,
+      "contact_cost": 53700.0,
+      "total_cost": 668996.0762,
+      "cost_do_nothing": 754516.6162,
+      "net_benefit": 85520.54000000004,
+      "balance_targeted": 50240059.510000005
+    },
+    {
+      "policy": "Naive 0.50 threshold",
+      "threshold": "0.500",
+      "n_targeted": 211,
+      "targeted_share": 0.1055,
+      "tp": 178,
+      "fp": 33,
+      "fn": 229,
+      "precision": 0.8436018957345972,
+      "recall": 0.43734643734643736,
+      "contact_cost": 21100.0,
+      "total_cost": 689740.66015,
+      "cost_do_nothing": 754516.6162,
+      "net_benefit": 64775.95605000004,
+      "balance_targeted": 19759024.67
+    },
+    {
+      "policy": "Analytic break-even (mean customer)",
+      "threshold": "0.252",
+      "n_targeted": 537,
+      "targeted_share": 0.2685,
+      "tp": 297,
+      "fp": 240,
+      "fn": 110,
+      "precision": 0.553072625698324,
+      "recall": 0.7297297297297297,
+      "contact_cost": 53700.0,
+      "total_cost": 668996.0762,
+      "cost_do_nothing": 754516.6162,
+      "net_benefit": 85520.54000000004,
+      "balance_targeted": 50240059.510000005
+    },
+    {
+      "policy": "Value-weighted (per-customer threshold)",
+      "threshold": "per-customer",
+      "n_targeted": 571,
+      "targeted_share": 0.2855,
+      "tp": 252,
+      "fp": 319,
+      "fn": 155,
+      "precision": 0.4413309982486865,
+      "recall": 0.6191646191646192,
+      "contact_cost": 57100.0,
+      "total_cost": 651991.1418000001,
+      "cost_do_nothing": 754516.6162,
+      "net_benefit": 102525.47439999995,
+      "balance_targeted": 72229639.7
+    }
+  ],
+  "tiers": [
+    {
+      "risk_tier": "Very High",
+      "prob_range": "60%-100%",
+      "n_customers": 185,
+      "share_of_customers": 0.0925,
+      "actual_churn_rate": 0.8702702702702703,
+      "lift_vs_base": 4.276512384620493,
+      "balance": 17662213.57,
+      "share_of_balance": 0.11483194628915103,
+      "mean_balance": 95471.4247027027,
+      "expected_churners": 156.68546239999998,
+      "actual_churners": 161,
+      "expected_contribution_at_risk": 307174.79201441014,
+      "balance_exposure_expected": 14967025.944720507
+    },
+    {
+      "risk_tier": "High",
+      "prob_range": "40%-60%",
+      "n_customers": 130,
+      "share_of_customers": 0.065,
+      "actual_churn_rate": 0.5230769230769231,
+      "lift_vs_base": 2.5704025704025706,
+      "balance": 11339045.91,
+      "share_of_balance": 0.07372149055648282,
+      "mean_balance": 87223.43007692308,
+      "expected_churners": 64.21143416999999,
+      "actual_churners": 68,
+      "expected_contribution_at_risk": 114861.21501426786,
+      "balance_exposure_expected": 5582532.165288392
+    },
+    {
+      "risk_tier": "Medium",
+      "prob_range": "20%-40%",
+      "n_customers": 402,
+      "share_of_customers": 0.201,
+      "actual_churn_rate": 0.24378109452736318,
+      "lift_vs_base": 1.1979414964489592,
+      "balance": 38725651.68,
+      "share_of_balance": 0.25177715896740405,
+      "mean_balance": 96332.46686567164,
+      "expected_churners": 108.46864016999999,
+      "actual_churners": 98,
+      "expected_contribution_at_risk": 211852.15815167932,
+      "balance_exposure_expected": 10321436.307158967
+    },
+    {
+      "risk_tier": "Low",
+      "prob_range": "0%-20%",
+      "n_customers": 1283,
+      "share_of_customers": 0.6415,
+      "actual_churn_rate": 0.06235385814497272,
+      "lift_vs_base": 0.3064071653315613,
+      "balance": 86082321.73,
+      "share_of_balance": 0.5596694041869622,
+      "mean_balance": 67094.56097427904,
+      "expected_churners": 84.19289528990001,
+      "actual_churners": 80,
+      "expected_contribution_at_risk": 148939.24134430994,
+      "balance_exposure_expected": 7236479.828990746
+    }
+  ],
+  "capacity": [
+    {
+      "capacity_share": 0.05,
+      "n_contacted": 100,
+      "churners_caught": 93,
+      "capture_rate": 0.2285012285012285,
+      "precision": 0.93,
+      "balance_contacted": 9325165.0,
+      "balance_at_risk_caught": 8742454.51,
+      "contact_cost": 10000.0,
+      "net_benefit": 34874.77255
+    },
+    {
+      "capacity_share": 0.1,
+      "n_contacted": 200,
+      "churners_caught": 169,
+      "capture_rate": 0.4152334152334152,
+      "precision": 0.845,
+      "balance_contacted": 19092595.72,
+      "balance_at_risk_caught": 16063762.26,
+      "contact_cost": 20000.0,
+      "net_benefit": 62431.3113
+    },
+    {
+      "capacity_share": 0.2,
+      "n_contacted": 400,
+      "churners_caught": 255,
+      "capture_rate": 0.6265356265356266,
+      "precision": 0.6375,
+      "balance_contacted": 36418164.36,
+      "balance_at_risk_caught": 23169581.88,
+      "contact_cost": 40000.0,
+      "net_benefit": 79035.4094
+    },
+    {
+      "capacity_share": 0.3,
+      "n_contacted": 600,
+      "churners_caught": 305,
+      "capture_rate": 0.7493857493857494,
+      "precision": 0.5083333333333333,
+      "balance_contacted": 56531917.58,
+      "balance_at_risk_caught": 27911160.090000004,
+      "contact_cost": 60000.0,
+      "net_benefit": 83368.30045000001
+    },
+    {
+      "capacity_share": 0.4,
+      "n_contacted": 800,
+      "churners_caught": 342,
+      "capture_rate": 0.8402948402948403,
+      "precision": 0.4275,
+      "balance_contacted": 75183112.22,
+      "balance_at_risk_caught": 31109783.37,
+      "contact_cost": 80000.0,
+      "net_benefit": 79823.91684999998
+    },
+    {
+      "capacity_share": 0.5,
+      "n_contacted": 1000,
+      "churners_caught": 363,
+      "capture_rate": 0.8918918918918919,
+      "precision": 0.363,
+      "balance_contacted": 94613311.52000001,
+      "balance_at_risk_caught": 33280671.24,
+      "contact_cost": 100000.0,
+      "net_benefit": 70940.85620000001
+    },
+    {
+      "capacity_share": 1.0,
+      "n_contacted": 2000,
+      "churners_caught": 407,
+      "capture_rate": 1.0,
+      "precision": 0.2035,
+      "balance_contacted": 153809232.89000002,
+      "balance_at_risk_caught": 36708330.81,
+      "contact_cost": 200000.0,
+      "net_benefit": -11370.845949999988
+    }
+  ],
+  "channels": [
+    {
+      "channel": "Digital nudge (email / app)",
+      "contact_cost": 25.0,
+      "retention_success": 0.15,
+      "optimal_flat_threshold": 0.09,
+      "n_targeted": 4319,
+      "targeted_share": 0.539875,
+      "precision": 0.34336652002778423,
+      "recall": 0.9098159509202454,
+      "net_benefit": 316963.7512899996,
+      "value_weighted_targeted_share": 0.45625,
+      "value_weighted_net_benefit": 338304.79729000013,
+      "break_even_for_mean_customer": 0.10564408935379684
+    },
+    {
+      "channel": "Blended programme (base case)",
+      "contact_cost": 100.0,
+      "retention_success": 0.25,
+      "optimal_flat_threshold": 0.21,
+      "n_targeted": 2085,
+      "targeted_share": 0.260625,
+      "precision": 0.5553956834532374,
+      "recall": 0.7104294478527607,
+      "net_benefit": 339920.73320000013,
+      "value_weighted_targeted_share": 0.273125,
+      "value_weighted_net_benefit": 393321.4890999999,
+      "break_even_for_mean_customer": 0.2535458144491124
+    },
+    {
+      "channel": "Assisted call + fee waiver",
+      "contact_cost": 250.0,
+      "retention_success": 0.45,
+      "optimal_flat_threshold": 0.21,
+      "n_targeted": 2085,
+      "targeted_share": 0.260625,
+      "precision": 0.5553956834532374,
+      "recall": 0.7104294478527607,
+      "net_benefit": 465907.31975999987,
+      "value_weighted_targeted_share": 0.21225,
+      "value_weighted_net_benefit": 585918.56109,
+      "break_even_for_mean_customer": 0.3521469645126561
+    }
+  ],
+  "break_even_by_balance": [
+    {
+      "balance_band": "Zero",
+      "n_customers": 726,
+      "mean_balance": 0.0,
+      "contribution_at_risk_per_customer": 50.0,
+      "break_even_probability": 8.0,
+      "share_clearing_break_even": 0.0,
+      "churners": 107,
+      "balance_exposure": 0.0
+    },
+    {
+      "balance_band": "<75k",
+      "n_customers": 74,
+      "mean_balance": 61408.743783783786,
+      "contribution_at_risk_per_customer": 1278.1748756756758,
+      "break_even_probability": 0.31294622325333205,
+      "share_clearing_break_even": 0.33783783783783783,
+      "churners": 22,
+      "balance_exposure": 1299027.4900000002
+    },
+    {
+      "balance_band": "75-100k",
+      "n_customers": 229,
+      "mean_balance": 89272.45510917032,
+      "contribution_at_risk_per_customer": 1835.4491021834065,
+      "break_even_probability": 0.2179303144522883,
+      "share_clearing_break_even": 0.25327510917030566,
+      "churners": 35,
+      "balance_exposure": 3121082.6100000003
+    },
+    {
+      "balance_band": "100-125k",
+      "n_customers": 413,
+      "mean_balance": 112536.72380145277,
+      "contribution_at_risk_per_customer": 2300.7344760290553,
+      "break_even_probability": 0.17385752426780626,
+      "share_clearing_break_even": 0.4721549636803874,
+      "churners": 109,
+      "balance_exposure": 12278746.76
+    },
+    {
+      "balance_band": "125-150k",
+      "n_customers": 358,
+      "mean_balance": 136569.6428212291,
+      "contribution_at_risk_per_customer": 2781.392856424582,
+      "break_even_probability": 0.14381283790100438,
+      "share_clearing_break_even": 0.505586592178771,
+      "churners": 84,
+      "balance_exposure": 11438915.53
+    },
+    {
+      "balance_band": "150-200k",
+      "n_customers": 191,
+      "mean_balance": 165123.8734031414,
+      "contribution_at_risk_per_customer": 3352.477468062828,
+      "break_even_probability": 0.11931474672404978,
+      "share_clearing_break_even": 0.5235602094240838,
+      "churners": 44,
+      "balance_exposure": 7276701.5
+    },
+    {
+      "balance_band": "200k+",
+      "n_customers": 9,
+      "mean_balance": 212592.75,
+      "contribution_at_risk_per_customer": 4301.8550000000005,
+      "break_even_probability": 0.09298314331840565,
+      "share_clearing_break_even": 0.8888888888888888,
+      "churners": 6,
+      "balance_exposure": 1293856.92
+    }
+  ],
+  "horizon": [
+    {
+      "horizon_years": 1,
+      "optimal_flat_threshold": 0.21,
+      "net_benefit_oof": 339920.73320000013,
+      "analytic_mean_threshold": 0.2518745243716793
+    },
+    {
+      "horizon_years": 2,
+      "optimal_flat_threshold": 0.09,
+      "net_benefit_oof": 984562.5042999992,
+      "analytic_mean_threshold": 0.12593726218583964
+    },
+    {
+      "horizon_years": 3,
+      "optimal_flat_threshold": 0.07,
+      "net_benefit_oof": 1694173.9346999992,
+      "analytic_mean_threshold": 0.08395817479055977
+    },
+    {
+      "horizon_years": 5,
+      "optimal_flat_threshold": 0.05,
+      "net_benefit_oof": 3163848.093249999,
+      "analytic_mean_threshold": 0.05037490487433586
+    }
+  ],
+  "sensitivity_threshold": [
+    {
+      "contact_cost": 25.0,
+      "s=0.10": 0.12,
+      "s=0.15": 0.09,
+      "s=0.25": 0.05,
+      "s=0.35": 0.05,
+      "s=0.45": 0.04
+    },
+    {
+      "contact_cost": 50.0,
+      "s=0.10": 0.21,
+      "s=0.15": 0.16,
+      "s=0.25": 0.09,
+      "s=0.35": 0.09,
+      "s=0.45": 0.07
+    },
+    {
+      "contact_cost": 100.0,
+      "s=0.10": 0.5,
+      "s=0.15": 0.31,
+      "s=0.25": 0.21,
+      "s=0.35": 0.14,
+      "s=0.45": 0.11
+    },
+    {
+      "contact_cost": 150.0,
+      "s=0.10": 0.76,
+      "s=0.15": 0.5,
+      "s=0.25": 0.31,
+      "s=0.35": 0.21,
+      "s=0.45": 0.16
+    },
+    {
+      "contact_cost": 250.0,
+      "s=0.10": 0.89,
+      "s=0.15": 0.81,
+      "s=0.25": 0.5,
+      "s=0.35": 0.31,
+      "s=0.45": 0.21
+    }
+  ],
+  "sensitivity_net_benefit": [
+    {
+      "contact_cost": 25.0,
+      "s=0.10": 177981.75255999947,
+      "s=0.15": 316963.7512899996,
+      "s=0.25": 604159.6186499996,
+      "s=0.35": 903043.4661099999,
+      "s=0.45": 1205316.9877399993
+    },
+    {
+      "contact_cost": 50.0,
+      "s=0.10": 115118.29327999987,
+      "s=0.15": 227139.31828999985,
+      "s=0.25": 492281.2521499996,
+      "s=0.35": 775573.7530099996,
+      "s=0.45": 1062194.3608199998
+    },
+    {
+      "contact_cost": 100.0,
+      "s=0.10": 45440.15063999966,
+      "s=0.15": 126763.57568999985,
+      "s=0.25": 339920.73320000013,
+      "s=0.35": 581392.8143699998,
+      "s=0.45": 846114.0002399995
+    },
+    {
+      "contact_cost": 150.0,
+      "s=0.10": 13418.970480000135,
+      "s=0.15": 68160.22595999949,
+      "s=0.25": 239472.6261499999,
+      "s=0.35": 455039.02648,
+      "s=0.45": 681417.9548699996
+    },
+    {
+      "contact_cost": 250.0,
+      "s=0.10": -15102.528320000507,
+      "s=0.15": 8901.020409999881,
+      "s=0.25": 113600.37660000008,
+      "s=0.35": 267581.6766099995,
+      "s=0.45": 465907.31975999987
+    }
+  ]
+}

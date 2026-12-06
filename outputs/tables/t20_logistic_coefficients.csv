@@ -1,0 +1,18 @@
+feature,coefficient,odds_ratio,pct_change_in_odds,unit,direction,label
+ProductsBin_2,-2.3573961269459116,0.09466640184111998,-90.533359815888,vs reference,lowers churn odds,Products = 2
+Geography_Germany,0.9821437919357004,2.6701744088239465,167.01744088239465,vs reference,raises churn odds,Country: Germany
+ProductsBin_3+,0.8565259556568592,2.3549652126408027,135.4965212640803,vs reference,raises churn odds,Products = 3+
+Age,0.6463480695257628,1.908558164948034,90.8558164948034,per 1 SD,raises churn odds,Age
+IsActiveMember,-0.5722952937898683,0.5642288802326056,-43.57711197673944,per 1 SD,lowers churn odds,Active member
+Gender_Male,-0.5391560978025038,0.5832402424713189,-41.67597575286811,vs reference,lowers churn odds,Gender: male
+NumOfProducts,0.4400221555910447,1.552741620038573,55.274162003857306,per 1 SD,raises churn odds,Number of products
+TenureRatio,-0.32790280256531573,0.720433040545726,-27.956695945427402,per 1 SD,lowers churn odds,Tenure / age
+Tenure,0.2507948767013254,1.2850464643251045,28.504646432510448,per 1 SD,raises churn odds,Tenure (years)
+Active_x_Products,0.15092135767168208,1.1629052009130523,16.290520091305225,per 1 SD,raises churn odds,Active x products
+BalanceToSalary,0.14239019909078401,1.1530264706517057,15.302647065170571,per 1 SD,raises churn odds,Balance / salary
+Geography_Spain,0.11952803301076882,1.1269648358417768,12.696483584177676,vs reference,raises churn odds,Country: Spain
+ZeroBalance,0.11019673198720373,1.1164976996652813,11.649769966528133,per 1 SD,raises churn odds,Zero balance flag
+Balance,0.09910013462430392,1.1041768603583846,10.417686035838457,per 1 SD,raises churn odds,Account balance
+CreditScore,-0.08685842742097777,0.9168068811605309,-8.319311883946911,per 1 SD,lowers churn odds,Credit score
+HasCrCard,-0.050666985499692785,0.9505951798072109,-4.940482019278914,per 1 SD,lowers churn odds,Has credit card
+EstimatedSalary,0.048767205500094,1.0499758936739207,4.997589367392075,per 1 SD,raises churn odds,Estimated salary
